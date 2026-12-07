@@ -89,6 +89,6 @@ public class Day6 implements Day {
         String[][] grid = new String[size][size];
         
 
-        System.out.println("Day 6, Part 1 Answer: " + lightMap.keySet().toArray()[0]);
+        System.out.println("Day 6, Part 2 Answer: " + lightMap.keySet().toArray()[0]);
     }
 }
